@@ -16,8 +16,8 @@
 ## 🚀 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/BudongJW/debutkit/pull/1) in [BudongJW/debutkit](https://github.com/BudongJW/debutkit)
-2. 💪 Opened PR [#1](https://github.com/BudongJW/debutkit/pull/1) in [BudongJW/debutkit](https://github.com/BudongJW/debutkit)
+1. 🎉 Merged PR [#20](https://github.com/BudongJW/political-theme-stock/pull/20) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
+2. 💪 Opened PR [#20](https://github.com/BudongJW/political-theme-stock/pull/20) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
 3. 🎉 Merged PR [#6](https://github.com/BudongJW/imjangwang-shorts/pull/6) in [BudongJW/imjangwang-shorts](https://github.com/BudongJW/imjangwang-shorts)
 4. 💪 Opened PR [#6](https://github.com/BudongJW/imjangwang-shorts/pull/6) in [BudongJW/imjangwang-shorts](https://github.com/BudongJW/imjangwang-shorts)
 5. 🎉 Merged PR [#5](https://github.com/BudongJW/imjangwang-shorts/pull/5) in [BudongJW/imjangwang-shorts](https://github.com/BudongJW/imjangwang-shorts)
