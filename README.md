@@ -16,10 +16,10 @@
 ## 🚀 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#20](https://github.com/BudongJW/political-theme-stock/pull/20) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
-2. 💪 Opened PR [#20](https://github.com/BudongJW/political-theme-stock/pull/20) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
-3. 🎉 Merged PR [#6](https://github.com/BudongJW/imjangwang-shorts/pull/6) in [BudongJW/imjangwang-shorts](https://github.com/BudongJW/imjangwang-shorts)
-4. 💪 Opened PR [#6](https://github.com/BudongJW/imjangwang-shorts/pull/6) in [BudongJW/imjangwang-shorts](https://github.com/BudongJW/imjangwang-shorts)
+1. 🎉 Merged PR [#21](https://github.com/BudongJW/political-theme-stock/pull/21) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
+2. 💪 Opened PR [#21](https://github.com/BudongJW/political-theme-stock/pull/21) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
+3. 🎉 Merged PR [#20](https://github.com/BudongJW/political-theme-stock/pull/20) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
+4. 💪 Opened PR [#20](https://github.com/BudongJW/political-theme-stock/pull/20) in [BudongJW/political-theme-stock](https://github.com/BudongJW/political-theme-stock)
 5. 🎉 Merged PR [#5](https://github.com/BudongJW/imjangwang-shorts/pull/5) in [BudongJW/imjangwang-shorts](https://github.com/BudongJW/imjangwang-shorts)
 6. 💪 Opened PR [#5](https://github.com/BudongJW/imjangwang-shorts/pull/5) in [BudongJW/imjangwang-shorts](https://github.com/BudongJW/imjangwang-shorts)
 7. 💪 Opened PR [#47](https://github.com/BudongJW/stream2clip/pull/47) in [BudongJW/stream2clip](https://github.com/BudongJW/stream2clip)
